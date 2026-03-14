@@ -1,0 +1,60 @@
+body{
+font-family: 'Poppins', sans-serif;
+background:#f5f5f5;
+}
+
+/* Home */
+
+.home-section{
+padding:120px 0;
+background:linear-gradient(120deg,#4e73df,#6f42c1);
+color:white;
+}
+
+.home-section h1{
+font-family:'Playfair Display',serif;
+font-size:45px;
+}
+
+/* About */
+
+.about-section{
+padding:80px 0;
+background:white;
+}
+
+/* Portfolio */
+
+.portfolio-section{
+padding:80px 0;
+}
+
+.project-card{
+transition:0.3s;
+}
+
+.project-card:hover{
+transform:translateY(-10px);
+box-shadow:0 10px 20px rgba(0,0,0,0.2);
+}
+
+/* Contact */
+
+.contact-section{
+padding:80px 0;
+background:#eeeeee;
+}
+
+.contact-form{
+max-width:500px;
+margin:auto;
+}
+
+/* Footer */
+
+footer{
+background:#222;
+color:white;
+padding:15px;
+margin-top:40px;
+}
